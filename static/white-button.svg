@@ -1,0 +1,11 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="25" cy="25" r="25" transform="matrix(-1 0 0 1 50 0)" fill="url(#paint0_radial_40_4071)"/>
+<circle cx="12.2014" cy="12.2014" r="11.7014" transform="matrix(-1 0 0 1 37.2017 12.7986)" stroke="white"/>
+<circle cx="7.22278" cy="7.22278" r="7.22278" transform="matrix(-1 0 0 1 32.2227 17.7773)" fill="white"/>
+<defs>
+<radialGradient id="paint0_radial_40_4071" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(25 25) rotate(90) scale(25)">
+<stop offset="0.0480769" stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
