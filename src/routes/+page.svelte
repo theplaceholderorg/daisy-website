@@ -36,7 +36,7 @@
 </svelte:head>
 
 <div class="landing">
-	<img class="background" src="/blue-bg.png" alt="" aria-hidden="true" />
+	<img class="background" src="/blue-bg.webp" alt="" aria-hidden="true" />
 
 	<!-- Header -->
 	<header>
