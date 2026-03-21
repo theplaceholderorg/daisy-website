@@ -1,3 +1,17 @@
+<script>
+	let dmgUrl = $state('https://github.com/theplaceholderorg/daisy-app/releases/latest');
+
+	async function loadVersion() {
+		try {
+			const res = await fetch('/version.json');
+			const data = await res.json();
+			if (data.dmgUrl) dmgUrl = data.dmgUrl;
+		} catch {}
+	}
+
+	$effect(() => { loadVersion(); });
+</script>
+
 <svelte:head>
 	<title>Daisy</title>
 </svelte:head>
@@ -26,7 +40,7 @@
 
 	<!-- Footer -->
 	<footer>
-		<a href="https://github.com/theplaceholderorg/daisy-app/releases/download/v0.0.1/daisy-v0.0.1-mac.dmg" class="download-btn">Download for macOS</a>
+		<a href={dmgUrl} class="download-btn">Download for macOS</a>
 		<a href="/" class="discord-link">Join us on discord</a>
 	</footer>
 </div>
