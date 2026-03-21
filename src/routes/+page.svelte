@@ -26,7 +26,7 @@
 
 	<!-- Footer -->
 	<footer>
-		<a href="https://github.com/theplaceholderorg/daisy-app/releases/latest" class="download-btn">Download for macOS</a>
+		<a href="https://github.com/theplaceholderorg/daisy-app/releases/download/v0.0.1/daisy-v0.0.1-mac.dmg" class="download-btn">Download for macOS</a>
 		<a href="/" class="discord-link">Join us on discord</a>
 	</footer>
 </div>
